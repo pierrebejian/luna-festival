@@ -1,10 +1,10 @@
 [project]
-name = "prog-festival"
+name = "luna-festival"
 version = "0.1.0"
-description = "Add your description here"
+description = "Aide à la programmation du Luna Festival à partir de données d'écoute"
 readme = "README.md"
 authors = [
-    { name = "Pierre Bejian", email = "300942012+pbejian@users.noreply.github.com" }
+    { name = "Pierre Bejian", email = "352512452+pierrebejian@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-prog-festival = "prog_festival:main"
+luna-festival = "luna_festival:main"
 
 [build-system]
 requires = ["uv_build>=0.12.7,<0.13.0"]
